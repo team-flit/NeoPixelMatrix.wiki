@@ -6,13 +6,13 @@ void colorFlash(uint32_t c, uint_32, n) {
       strip.setPixelColor(i, c);
       strip.show();
     }
-    delay(100)
+    delay(100);
     for(uint16_t i=0; i<strip.numPixels(); i++) {
       strip.setPixelColor(i, strip.Color(0,0,0));
       strip.show();
     }
+    delay(100);
   }
-  delay(100);
 }
 ```
 
