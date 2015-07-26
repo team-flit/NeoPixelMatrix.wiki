@@ -26,7 +26,7 @@ colorFlash(strip.Color(255,0,0), 10)
 
 ### Text Flash Function
 ```arduino
-void textFlash(uint32_t c, uint_16 n) {
+void textFlash (uint32_t c, uint16_t n) {
   for ( int i = 0; i < n; i++ ) {
     matrix.setTextColor(c);
     matrix.print(F("Howdy"));
@@ -45,4 +45,3 @@ void textFlash(uint32_t c, uint_16 n) {
 textFlash(matrix.Color(255,0,0), 10)
 ```
 10번만큼 반복합니다.
-
